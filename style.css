@@ -1,0 +1,88 @@
+/* Habillage de l'application — sobriété et lisibilité.
+   Chargé par app.py au démarrage (charger_style). */
+
+/* Police de caractère des titres : serif élégant, corps en police système. */
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap');
+
+h1, h2, h3 {
+    font-family: 'Source Serif 4', Georgia, serif !important;
+    font-weight: 600 !important;
+    letter-spacing: -0.01em;
+    color: #101828;
+}
+
+/* Largeur de lecture contenue et respiration verticale. */
+[data-testid="stMainBlockContainer"] {
+    max-width: 1240px;
+    padding-top: 4rem;
+}
+
+/* Étiquette de groupe des cartes d'indicateurs. */
+.etiquette {
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: #667085;
+    margin: 0.8rem 0 0.2rem;
+}
+
+/* Cartes des dernières valeurs (st.metric). */
+[data-testid="stMetric"] {
+    background: #ffffff;
+    border: 1px solid #e7eaf0;
+    border-radius: 14px;
+    padding: 1rem 1.2rem;
+    box-shadow: 0 1px 3px rgba(16, 24, 40, 0.06);
+}
+[data-testid="stMetricLabel"] p {
+    font-size: 0.8rem;
+    color: #667085;
+}
+[data-testid="stMetricValue"] {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 1.9rem;
+    color: #101828;
+}
+
+/* Barre latérale légèrement teintée, séparée par un filet. */
+[data-testid="stSidebar"] {
+    background: #f8f9fb;
+    border-right: 1px solid #eef0f4;
+}
+
+/* Boutons de raccourci de période (colonnes de la barre latérale) :
+   compacts et sur une seule ligne. */
+[data-testid="stSidebar"] [data-testid="stHorizontalBlock"] {
+    gap: 0.4rem;
+}
+[data-testid="stSidebar"] [data-testid="stHorizontalBlock"] button {
+    width: 100%;
+    min-height: 1.9rem;
+    padding: 0.15rem 0.2rem;
+}
+[data-testid="stSidebar"] [data-testid="stHorizontalBlock"] button p {
+    font-size: 0.78rem;
+    white-space: nowrap;
+}
+
+/* Boutons et encadrés adoucis. */
+[data-testid="stBaseButton-secondary"],
+[data-testid="stBaseButton-primary"],
+[data-testid="stDownloadButton"] button {
+    border-radius: 10px;
+}
+[data-testid="stExpander"] {
+    border: 1px solid #e7eaf0;
+    border-radius: 12px;
+}
+
+/* Chrome Streamlit masqué : l'app est destinée à être présentée. */
+[data-testid="stAppDeployButton"],
+[data-testid="stDecoration"],
+[data-testid="stMainMenu"] {
+    display: none;
+}
+footer {
+    visibility: hidden;
+}
